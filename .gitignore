@@ -6,3 +6,4 @@ checkpoints/
 index.db
 tests.jsonl
 .venv*/
+desktop.ini
